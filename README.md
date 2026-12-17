@@ -9,3 +9,7 @@ An extension's call to `console.log`, `info`, `warn`, `error` or `debug` writes 
 ```sh
 pi install git:github.com/uael/pi-quiet-console
 ```
+
+## Use
+
+Nothing to call. Read what extensions wrote with `tail -f ~/.pi/agent/logs/console.log`.

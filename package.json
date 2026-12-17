@@ -1,11 +1,19 @@
 {
   "name": "pi-quiet-console",
   "version": "0.1.0",
-  "description": "Keeps the console output of Pi extensions out of the TUI: it goes to a log file, and an error also shows as a notification.",
+  "description": "Keeps the console output of Pi extensions off the prompt: it goes to a log file, and an error also shows as a notification.",
   "keywords": [
-    "pi-package"
+    "pi-package",
+    "pi",
+    "pi-extension",
+    "tui",
+    "console"
   ],
-  "license": "MIT",
+  "license": "Apache-2.0",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/uael/pi-quiet-console.git"
+  },
   "type": "module",
   "pi": {
     "extensions": [
@@ -14,5 +22,6 @@
   },
   "peerDependencies": {
     "@earendil-works/pi-coding-agent": "*"
-  }
+  },
+  "author": "Abel Lucas"
 }
